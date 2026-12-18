@@ -1,0 +1,29 @@
+{
+    "workflow": [
+        {
+            "step": 1,
+            "phase": "Plan",
+            "action": "Define the analysis objectives: validate transaction data integrity, categorize all transactions into the five predefined categories (Shopping, Dining, Utilities, Income, Other), and prepare to calculate key financial metrics (total spending, total income, top 3 merchants by spending, average expense)."
+        },
+        {
+            "step": 2,
+            "phase": "Act",
+            "action": "Process the transaction list. First, validate each entry has a valid date, merchant name, numerical amount, and description. Then, assign each transaction to a single category (Shopping, Dining, Utilities, Income, or Other) based on the merchant name and description."
+        },
+        {
+            "step": 3,
+            "phase": "Observe",
+            "action": "Calculate the required financial metrics from the categorized data: sum all negative amounts for total spending, sum all positive amounts for total income, identify the three merchants with the highest cumulative negative amounts, and compute the average of all negative transaction amounts."
+        },
+        {
+            "step": 4,
+            "phase": "Summarize",
+            "action": "Generate a concise financial summary (\u2264100 words) based on the observed metrics. The summary will state total income, total spending, net position, the top spending category, and note the top merchant."
+        },
+        {
+            "step": 5,
+            "phase": "Reflect",
+            "action": "Review the analysis process and results. Identify at least two potential errors or inconsistencies (e.g., in categorization logic or data anomalies) and suggest corresponding improvements for future analysis cycles."
+        }
+    ]
+}
