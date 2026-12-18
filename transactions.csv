@@ -1,1 +1,28 @@
-Synthetic transaction dataset of an individual during October 2026.  
+date,merchant,amount,description
+2026-10-01,Employer,2350.00,Biweekly paycheck
+2026-10-01,Apartment Leasing Office,-1325.00,Monthly apartment rent
+2026-10-02,Walmart,-92.76,Groceries and household essentials
+2026-10-03,Starbucks,-6.45,Coffee before work
+2026-10-04,City Transit,-34.00,Monthly transit pass reload
+2026-10-05,Electric Utility,-98.21,Monthly electricity bill
+2026-10-07,Target,-54.89,Laundry detergent and toiletries
+2026-10-08,Chipotle,-16.30,Lunch
+2026-10-09,Amazon,-42.67,Kitchen utensils
+2026-10-10,Internet Provider,-59.99,Monthly home internet bill
+2026-10-11,Walmart,-65.23,Groceries
+2026-10-12,Starbucks,-7.05,Tea and pastry
+2026-10-13,Rideshare,-18.20,Ride to work
+2026-10-15,Employer,2350.00,Biweekly paycheck
+2026-10-16,Grocery Market,-118.45,Weekly groceries
+2026-10-17,Pizzeria,-27.80,Dinner
+2026-10-18,Natural Gas Utility,-43.75,Monthly natural gas bill
+2026-10-19,Amazon,-36.50,Phone case
+2026-10-20,Water Utility,-28.40,Monthly water bill
+2026-10-22,Starbucks,-9.75,Coffee and breakfast
+2026-10-23,Pharmacy,-22.59,Shampoo and soap
+2026-10-24,Streaming Service,-15.99,Monthly streaming subscription
+2026-10-25,Walmart,-87.10,Groceries and paper towels
+2026-10-27,Online Marketplace,-70.60,Running shoes
+2026-10-28,Chipotle,-14.85,Lunch
+2026-10-30,Local Client,285.00,Freelance design payment
+2026-10-31,Fitness Center,-30.00,Monthly gym membership
