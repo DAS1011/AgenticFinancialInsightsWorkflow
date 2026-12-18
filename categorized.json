@@ -1,0 +1,166 @@
+{
+    "categorized": [
+        {
+            "date": "2026-10-01",
+            "merchant": "Employer",
+            "amount": 2350.0,
+            "category": "Income"
+        },
+        {
+            "date": "2026-10-01",
+            "merchant": "Apartment Leasing Office",
+            "amount": -1325.0,
+            "category": "Other"
+        },
+        {
+            "date": "2026-10-02",
+            "merchant": "Walmart",
+            "amount": -92.76,
+            "category": "Shopping"
+        },
+        {
+            "date": "2026-10-03",
+            "merchant": "Starbucks",
+            "amount": -6.45,
+            "category": "Dining"
+        },
+        {
+            "date": "2026-10-04",
+            "merchant": "City Transit",
+            "amount": -34.0,
+            "category": "Other"
+        },
+        {
+            "date": "2026-10-05",
+            "merchant": "Electric Utility",
+            "amount": -98.21,
+            "category": "Utilities"
+        },
+        {
+            "date": "2026-10-07",
+            "merchant": "Target",
+            "amount": -54.89,
+            "category": "Shopping"
+        },
+        {
+            "date": "2026-10-08",
+            "merchant": "Chipotle",
+            "amount": -16.3,
+            "category": "Dining"
+        },
+        {
+            "date": "2026-10-09",
+            "merchant": "Amazon",
+            "amount": -42.67,
+            "category": "Shopping"
+        },
+        {
+            "date": "2026-10-10",
+            "merchant": "Internet Provider",
+            "amount": -59.99,
+            "category": "Utilities"
+        },
+        {
+            "date": "2026-10-11",
+            "merchant": "Walmart",
+            "amount": -65.23,
+            "category": "Shopping"
+        },
+        {
+            "date": "2026-10-12",
+            "merchant": "Starbucks",
+            "amount": -7.05,
+            "category": "Dining"
+        },
+        {
+            "date": "2026-10-13",
+            "merchant": "Rideshare",
+            "amount": -18.2,
+            "category": "Other"
+        },
+        {
+            "date": "2026-10-15",
+            "merchant": "Employer",
+            "amount": 2350.0,
+            "category": "Income"
+        },
+        {
+            "date": "2026-10-16",
+            "merchant": "Grocery Market",
+            "amount": -118.45,
+            "category": "Shopping"
+        },
+        {
+            "date": "2026-10-17",
+            "merchant": "Pizzeria",
+            "amount": -27.8,
+            "category": "Dining"
+        },
+        {
+            "date": "2026-10-18",
+            "merchant": "Natural Gas Utility",
+            "amount": -43.75,
+            "category": "Utilities"
+        },
+        {
+            "date": "2026-10-19",
+            "merchant": "Amazon",
+            "amount": -36.5,
+            "category": "Shopping"
+        },
+        {
+            "date": "2026-10-20",
+            "merchant": "Water Utility",
+            "amount": -28.4,
+            "category": "Utilities"
+        },
+        {
+            "date": "2026-10-22",
+            "merchant": "Starbucks",
+            "amount": -9.75,
+            "category": "Dining"
+        },
+        {
+            "date": "2026-10-23",
+            "merchant": "Pharmacy",
+            "amount": -22.59,
+            "category": "Shopping"
+        },
+        {
+            "date": "2026-10-24",
+            "merchant": "Streaming Service",
+            "amount": -15.99,
+            "category": "Other"
+        },
+        {
+            "date": "2026-10-25",
+            "merchant": "Walmart",
+            "amount": -87.1,
+            "category": "Shopping"
+        },
+        {
+            "date": "2026-10-27",
+            "merchant": "Online Marketplace",
+            "amount": -70.6,
+            "category": "Shopping"
+        },
+        {
+            "date": "2026-10-28",
+            "merchant": "Chipotle",
+            "amount": -14.85,
+            "category": "Dining"
+        },
+        {
+            "date": "2026-10-30",
+            "merchant": "Local Client",
+            "amount": 285.0,
+            "category": "Income"
+        },
+        {
+            "date": "2026-10-31",
+            "merchant": "Fitness Center",
+            "amount": -30.0,
+            "category": "Other"
+        }
+    ]
+}
